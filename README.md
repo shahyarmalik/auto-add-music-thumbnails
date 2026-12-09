@@ -12,8 +12,12 @@ To solve this problem, I created a Python script that automatically downloads an
 2. Open the script and update the "MUSIC_FOLDER" or "any required paths" variable with the path to your local music directory.
 3. Run the script.
 
-as for the "download songs with possible tags.py" script it requires python3 so you can execute it with this command
+As for the "download songs with possible tags.py" script, it requires Python 3, so you can execute it with this command
  ```bash
  /usr/bin/python3 download_songs.py && rm -rf ~/.cache/thumbnails/* && nautilus -q
+ ```
+And for the "download_videos_songs.py" script, it requires Python 3, so you can execute it with this command
+ ```bash
+/usr/bin/python3 download_videos_songs.py
  ```
 The script will automatically process all audio files in the folder and add the appropriate thumbnails.
